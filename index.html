@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Narimane Benacer · Data Analyst et Business Analyst</title>
-<meta name="description" content="Data Analyst et Business Analyst. Je rends les données fiables, puis lisibles : contrôle qualité, SQL, Power BI, analyse fonctionnelle. Disponible pour un CDI, partout en France.">
+<title>Narimane Benacer · Data Analyst, Data Scientist et Business Analyst</title>
+<meta name="description" content="Data Analyst, Data Scientist et Business Analyst. Je rends les données fiables, puis lisibles et prédictives : contrôle qualité, SQL, Power BI, Dataiku, machine learning, analyse fonctionnelle. Disponible pour un CDI, partout en France.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://narimanebenacer6-ops.github.io/">
-<meta property="og:title" content="Narimane Benacer · Data Analyst et Business Analyst">
-<meta property="og:description" content="Des données fiables avant le dashboard. Contrôle qualité, SQL, Power BI et analyse fonctionnelle. Disponible pour un CDI.">
+<meta property="og:title" content="Narimane Benacer · Data Analyst, Data Scientist et Business Analyst">
+<meta property="og:description" content="Des données fiables avant le dashboard. Contrôle qualité, SQL, Power BI, Dataiku et machine learning. Disponible pour un CDI.">
 <meta property="og:image" content="https://narimanebenacer6-ops.github.io/og-portfolio.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
@@ -122,6 +122,56 @@ h2{font-size:clamp(38px,5vw,66px);line-height:1.04;letter-spacing:-1.8px;font-we
 .card p{color:#C6CFDB;margin-bottom:18px}
 .card .chips{margin-top:auto;margin-bottom:0}
 
+/* proof */
+.proof{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:#8A5A00;background:#FFF3DC;border:1px solid #F3D9A6;border-radius:6px;padding:6px 10px;line-height:1.4}
+/* certifications */
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cert{background:#fff;border:1px solid #D9DDE5;border-radius:14px;padding:28px;display:flex;flex-direction:column}
+.cert .badge{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;margin-bottom:20px}
+.cert h3{font-size:20px;line-height:1.3;letter-spacing:-.3px}
+.cert .org{color:#4C5D80;font-weight:500;font-size:15px;margin:4px 0 2px}
+.cert .when{color:#8A6A2A;font-size:12px;margin-bottom:16px}
+.cert p{color:#2C3547;font-size:15.5px}
+.cert p b{color:var(--ink)}
+/* expertise extras */
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin:-24px 0 48px}
+.kw span{font-size:13px;font-weight:600;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid #D9DDE5;color:#2C3547}
+.row{position:relative;transition:background .25s}
+.row::before{content:"";position:absolute;left:-24px;top:40px;bottom:40px;width:4px;border-radius:4px;background:var(--accent);transform:scaleY(0);transition:transform .3s}
+.row:hover{background:linear-gradient(90deg,rgba(245,166,35,.07),transparent 70%)}
+.row:hover::before{transform:scaleY(1)}
+.row .role{color:#B66A00;font-size:12px;margin-bottom:12px}
+.row .num{font-size:44px;font-weight:800;letter-spacing:-1.5px;line-height:1;color:var(--ink);margin-bottom:12px}
+.row .num small{display:block;font-size:14px;line-height:1.4;font-weight:500;letter-spacing:0;color:var(--inkmuted);margin-top:6px}
+.row .proof{margin-top:14px}
+.cta-strip{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(120deg,#0F1D33,#0A1424);color:#fff;border-radius:16px;padding:30px 36px;transition:.25s}
+.cta-strip:hover{transform:translateY(-3px);box-shadow:0 20px 45px rgba(14,22,38,.25)}
+.cta-strip .mono{display:block;color:var(--accent);font-size:12px;margin-bottom:8px}
+.cta-strip b{font-size:22px;letter-spacing:-.3px}
+/* gallery */
+.gal-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;margin-bottom:24px;scroll-margin-top:100px}
+.gal-head .tag{margin:0}
+.gal-head h3{font-size:20px;font-weight:600;color:#C6CFDB}
+.gal-head .tools{display:flex;gap:8px;margin-left:auto}
+.gal-head .tools span{font-size:11px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#C9D2DE}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery figure{position:relative;margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--panel);cursor:zoom-in;transition:.25s}
+.gallery figure:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 20px 45px rgba(0,0,0,.45)}
+.gallery .g-main{grid-column:span 2;grid-row:span 2}
+.gallery .g-wide{grid-column:span 2}
+.gallery .g-wide img{aspect-ratio:auto;height:100%;max-height:260px}
+.g-note{border:1px dashed var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;justify-content:center;background:rgba(19,35,58,.5)}
+.g-note .tag{margin-bottom:10px}
+.g-note b{font-size:20px;margin-bottom:8px}
+.g-note p{color:var(--muted);font-size:15px}
+.gallery img{width:100%;height:100%;object-fit:cover;object-position:top left;aspect-ratio:16/10}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(10,20,36,.95));display:flex;flex-direction:column}
+.gallery figcaption b{font-size:15px}
+.gallery figcaption span{font-size:12.5px;color:var(--muted)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,10,20,.92);display:none;align-items:center;justify-content:center;padding:40px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:95vw;max-height:90vh;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb .x{position:absolute;top:18px;right:28px;font-size:40px;color:#fff;line-height:1}
 /* method */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
 .step{padding:34px 28px 10px 0;border-right:1px solid var(--line);margin-right:28px}
@@ -162,10 +212,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .table-h{display:none}
   .row{grid-template-columns:1fr;gap:10px}
   .row .arrow{display:none}
+  .row::before{display:none}
+  .cta-strip{flex-direction:column;align-items:flex-start}
   .steps{grid-template-columns:1fr 1fr}
   .step{border-right:none;margin-right:0;border-bottom:1px solid var(--line)}
   .tl .item{grid-template-columns:1fr;gap:8px}
   .edu,.clist,.facts{grid-template-columns:1fr}
+  .certs{grid-template-columns:1fr}
   section{padding:84px 0}
   .wrap{padding:0 22px}
 }
@@ -179,7 +232,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <a class="logo" href="#top"><div class="mark">NB</div><span>Narimane <b>Benacer</b></span></a>
     <div class="links">
       <a href="#expertise">Expertise</a>
+      <a href="#dashboards">Dashboards</a>
       <a href="#projets">Projets</a>
+      <a href="#certifications">Certifications</a>
       <a href="#methode">Méthode</a>
       <a href="#parcours">Parcours</a>
     </div>
@@ -193,14 +248,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div class="hero">
   <div class="wrap">
     <div>
-      <div class="kicker mono"><i></i>Data Analyst · Business Analyst · Consultante Data</div>
+      <div class="kicker mono"><i></i>Data Analyst · Data Scientist · Business Analyst</div>
       <h1>Un bon dashboard commence <em>avant</em> le dashboard.</h1>
-      <p class="lead">Je vérifie, je fiabilise et je modélise les données, puis je les rends lisibles pour les équipes métiers. SQL, Python, Power BI, et un vrai dialogue avec ceux qui prennent les décisions.</p>
+      <p class="lead">Je vérifie, je fiabilise et je modélise les données, puis je les rends lisibles et utiles pour prédire. SQL, Python, Power BI, Dataiku, machine learning, et un vrai dialogue avec ceux qui prennent les décisions.</p>
       <div class="cta">
         <a class="btn btn-accent" href="#projets">Voir mes projets <span class="arrow">→</span></a>
         <a class="btn btn-ghost" href="CV_Narimane_Benacer.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
       </div>
-      <div class="who"><span class="dot"></span><div><b>Disponible immédiatement pour un CDI</b>, partout en France. Master 2 en science des données (Université de Lorraine, Mines de Nancy), près de 4 ans d'expérience.</div></div>
+      <div class="who"><span class="dot"></span><div><b>Disponible immédiatement pour un CDI</b>, partout en France. Master 2 en science des données (Université de Lorraine, Mines de Nancy), près de 4 ans d'expérience. <b>4 certifications en 2026</b> : Dataiku, Databricks et Scrum.</div></div>
     </div>
     <div class="stack" aria-hidden="true">
       <div class="shot s1"><div class="bar"><i></i><i></i><i></i></div><img src="sr_vue_ensemble.png" alt=""></div>
@@ -210,8 +265,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div>
 
 <div class="marquee"><div class="track mono">
-  <span>Contrôle qualité</span><span>SQL et PostgreSQL</span><span>Modélisation en étoile</span><span>Power BI et DAX</span><span>Python</span><span>Analyse fonctionnelle</span><span>Recueil des besoins</span><span>Recette</span><span>Machine learning</span>
-  <span>Contrôle qualité</span><span>SQL et PostgreSQL</span><span>Modélisation en étoile</span><span>Power BI et DAX</span><span>Python</span><span>Analyse fonctionnelle</span><span>Recueil des besoins</span><span>Recette</span><span>Machine learning</span>
+  <span>Contrôle qualité</span><span>SQL et PostgreSQL</span><span>Modélisation en étoile</span><span>Power BI et DAX</span><span>Python</span><span>Analyse fonctionnelle</span><span>Recueil des besoins</span><span>Recette</span><span>Machine learning</span><span>Dataiku</span><span>Databricks</span>
+  <span>Contrôle qualité</span><span>SQL et PostgreSQL</span><span>Modélisation en étoile</span><span>Power BI et DAX</span><span>Python</span><span>Analyse fonctionnelle</span><span>Recueil des besoins</span><span>Recette</span><span>Machine learning</span><span>Dataiku</span><span>Databricks</span>
 </div></div>
 
 <!-- 01 EXPERTISE -->
@@ -220,33 +275,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="label mono"><span class="n">01</span><span class="ln"></span>Ce que j'apporte</div>
     <div class="head">
       <h2>Vous reconnaissez l'une de ces situations&nbsp;?</h2>
-      <p>Je pars du besoin métier, pas de l'outil. Voici comment j'interviens dans chaque cas.</p>
+      <p>Je pars du besoin métier, pas de l'outil. Pour chaque situation : ce que je fais, ce que vous y gagnez, et la preuve que je sais le faire.</p>
+    </div>
+    <div class="kw">
+      <span>Power BI</span><span>Tableau</span><span>DAX</span><span>SQL</span><span>PostgreSQL</span><span>Python</span><span>R</span><span>Dataiku</span><span>Databricks</span><span>Spark</span><span>Machine learning</span><span>Qualité des données</span><span>Recueil des besoins</span><span>Scrum</span><span>Jira</span>
     </div>
     <div class="table-h mono"><div>Votre situation</div><div>Ce que je fais</div><div>Ce que vous y gagnez</div><div></div></div>
     <div class="row">
-      <h3>Les chiffres changent d'un rapport à l'autre, et personne ne sait lequel croire.</h3>
+      <div><div class="role mono">Data Analyst · Analyste qualité des données</div><h3>Les chiffres changent d'un rapport à l'autre, et personne ne sait lequel croire.</h3></div>
       <p>Contrôles qualité automatisés en SQL et Python : doublons, intégrité entre les tables, valeurs incohérentes. Chaque anomalie est documentée avec la décision prise.</p>
-      <p class="gain">Des indicateurs fiables, et une méthode que l'équipe peut comprendre et refaire.</p>
+      <div><div class="num">29 %<small>des accidents auraient été comptés deux fois sans mon contrôle</small></div><p class="gain">Des indicateurs fiables, et une méthode que l'équipe peut comprendre et refaire.</p><span class="proof">Preuve : 36 contrôles qualité en SQL (projet Sécurité routière)</span></div>
       <span class="arrow">→</span>
     </div>
     <div class="row">
-      <h3>Le reporting prend des jours et reste dans des fichiers Excel.</h3>
-      <p>Modèle de données en étoile, mesures DAX (comparaison N-1, cumuls, Top N) et tableaux de bord Power BI clairs et navigables.</p>
-      <p class="gain">Un suivi à jour en quelques clics, lisible par tous.</p>
+      <div><div class="role mono">Data Analyst BI · Consultante Power BI</div><h3>Le reporting prend des jours et reste dans des fichiers Excel.</h3></div>
+      <p>Modèle de données en étoile, mesures DAX (comparaison N-1, cumuls, Top N) et tableaux de bord Power BI et Tableau clairs et navigables.</p>
+      <div><div class="num">5 pages<small>de dashboard Power BI, modèle en étoile et DAX</small></div><p class="gain">Un suivi à jour en quelques clics, lisible par tous.</p><span class="proof">Preuve : dashboards Power BI et Dataiku publiés sur GitHub</span></div>
       <span class="arrow">→</span>
     </div>
     <div class="row">
-      <h3>Les métiers et la technique ne parlent pas la même langue.</h3>
-      <p>Recueil des besoins, spécifications fonctionnelles, règles de gestion, recette en mode Agile et accompagnement des utilisateurs.</p>
-      <p class="gain">Un outil qui correspond vraiment au besoin, livré sans mauvaise surprise.</p>
+      <div><div class="role mono">Business Analyst Data · AMOA</div><h3>Les métiers et la technique ne parlent pas la même langue.</h3></div>
+      <p>Recueil des besoins, ateliers, spécifications fonctionnelles, règles de gestion, recette en mode Agile et accompagnement des utilisateurs.</p>
+      <div><div class="num">3 ans<small>en CDI comme interlocutrice data des métiers</small></div><p class="gain">Un outil qui correspond vraiment au besoin, livré sans mauvaise surprise.</p><span class="proof">Preuve : certifiée Scrum Fundamentals (SFC)</span></div>
       <span class="arrow">→</span>
     </div>
     <div class="row">
-      <h3>Vous voulez anticiper plutôt que constater.</h3>
-      <p>Modèles de prédiction et de classification en R et Python (régression, LASSO, Random Forest), avec une évaluation honnête de leurs limites.</p>
-      <p class="gain">Des priorités appuyées sur les données, pas sur l'intuition seule.</p>
+      <div><div class="role mono">Data Scientist · Machine learning</div><h3>Vous voulez anticiper plutôt que constater.</h3></div>
+      <p>Modèles de prédiction et de classification en R, Python et Dataiku (régression, LASSO, Random Forest), avec une évaluation honnête de leurs limites et sans fuite de données.</p>
+      <div><div class="num">0.802<small>ROC AUC de mon modèle Random Forest</small></div><p class="gain">Des priorités appuyées sur les données, pas sur l'intuition seule.</p><span class="proof">Preuve : certifiée Dataiku ML Practitioner</span></div>
       <span class="arrow">→</span>
     </div>
+    <div class="row">
+      <div><div class="role mono">Consultante Dataiku · Databricks</div><h3>Les données sont trop volumineuses pour Excel, ou dispersées dans plusieurs outils.</h3></div>
+      <p>Traitement de gros volumes avec Spark et Databricks, et chaînes de préparation reproductibles dans Dataiku (recettes visuelles, Flow).</p>
+      <div><div class="num">41 188<small>lignes préparées dans un Flow Dataiku</small></div><p class="gain">Des traitements qui tiennent la charge et que l'équipe peut relancer.</p><span class="proof">Preuve : Dataiku Core Designer, ML Practitioner et Databricks Fundamentals</span></div>
+      <span class="arrow">→</span>
+    </div>
+    <a class="cta-strip" href="#contact"><div><span class="mono">Votre offre ressemble à l'une de ces situations ?</span><b>Je suis disponible immédiatement pour un CDI, partout en France.</b></div><span class="btn btn-accent">Parlons-en <span class="arrow">→</span></span></a>
   </div>
 </section>
 
@@ -258,6 +323,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <h2>Pas des maquettes. Des projets construits de A à Z.</h2>
       <p>Données réelles, code disponible, et des résultats que je peux expliquer ligne par ligne.</p>
     </div>
+
+    <div id="dashboards" class="gal-head">
+      <div class="tag mono">Mes tableaux de bord en images</div>
+      <h3>Cliquez sur un dashboard pour l'agrandir.</h3>
+      <div class="tools mono"><span>Power BI</span><span>Dataiku</span><span>Tableau</span></div>
+    </div>
+    <div class="gallery">
+      <figure class="g-main" data-src="sr_vue_ensemble.png"><img src="sr_vue_ensemble.png" alt="Power BI, vue d'ensemble"><figcaption><b>Vue d'ensemble</b><span>Power BI · KPI et évolution mensuelle</span></figcaption></figure>
+      <figure data-src="sr_qualite.png"><img src="sr_qualite.png" alt="Power BI, qualité des données"><figcaption><b>Qualité des données</b><span>Power BI · 36 contrôles SQL</span></figcaption></figure>
+      <figure data-src="sr_victimes.png"><img src="sr_victimes.png" alt="Power BI, profil des victimes"><figcaption><b>Profil des victimes</b><span>Power BI · âge, sexe, gravité</span></figcaption></figure>
+      <figure data-src="sr_temporel.png"><img src="sr_temporel.png" alt="Power BI, analyse temporelle"><figcaption><b>Analyse temporelle</b><span>Power BI · heures, jours, mois</span></figcaption></figure>
+      <figure data-src="sr_territoires.png"><img src="sr_territoires.png" alt="Power BI, territoires"><figcaption><b>Territoires</b><span>Power BI · départements et agglomération</span></figcaption></figure>
+      <figure class="g-wide" data-src="dk_dashboard.png"><img src="dk_dashboard.png" alt="Dashboard Dataiku"><figcaption><b>Souscription bancaire</b><span>Dataiku · 3 graphiques sur 41 188 lignes</span></figcaption></figure>
+      <div class="g-wide g-note"><div class="tag mono">Tableau</div><b>Des dashboards Tableau aussi, au Cerema</b><p>Pendant mon stage, j'ai construit des tableaux de bord Power BI et Tableau sur l'état du réseau routier. Les données appartiennent à mes partenaires, je ne peux donc pas les montrer ici, mais je peux en parler en entretien.</p></div>
+    </div>
+    <div style="height:64px"></div>
+    <div class="lb" id="lb"><img alt=""><span class="x">×</span></div>
 
     <article class="proj">
       <div class="media grid2">
@@ -283,6 +365,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </div>
     </article>
 
+    <article class="proj">
+      <div class="media" style="display:grid;gap:2px;background:var(--line)">
+        <img src="dk_dashboard.png" alt="Dashboard Dataiku : taux de souscription par âge, contact précédent et mois">
+        <img src="dk_modele.png" alt="Résultats du modèle Random Forest dans Dataiku">
+      </div>
+      <div>
+        <div class="tag mono">Dataiku · Machine learning</div>
+        <h3>Prédire la souscription bancaire avec Dataiku</h3>
+        <p>Une banque appelle ses clients pour un dépôt à terme, mais seulement 11 % acceptent. Dans Dataiku, j'ai nettoyé les données, créé 3 nouvelles variables, construit un dashboard sur les 41 188 lignes, puis comparé deux modèles avec l'AutoML.</p>
+        <div class="facts">
+          <div class="fact"><b>41 188</b><span>clients analysés</span></div>
+          <div class="fact"><b>0.802</b><span>ROC AUC du Random Forest</span></div>
+          <div class="fact"><b>x7</b><span>de souscription si déjà contacté</span></div>
+        </div>
+        <p class="note">J'ai retiré la durée de l'appel, connue seulement après l'appel : la garder aurait créé une fuite de données et un modèle inutilisable en vrai.</p>
+        <div class="chips" style="margin-top:22px">
+          <span class="chip">Dataiku DSS</span><span class="chip">Recette Prepare</span><span class="chip">AutoML</span><span class="chip">Random Forest</span><span class="chip">Dashboard</span>
+        </div>
+        <a class="btn btn-light" href="https://github.com/narimanebenacer6-ops/dataiku-bank-marketing" target="_blank" rel="noopener">Voir le projet sur GitHub <span class="arrow">→</span></a>
+      </div>
+    </article>
+
     <div class="mini">
       <div class="card">
         <div class="tag mono">R · Machine learning · Projet en équipe de 3</div>
@@ -296,7 +400,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="tag mono">Python · Visualisation de données</div>
         <h3>Comprendre une campagne de marketing bancaire</h3>
         <p>Analyse exploratoire de 41 188 contacts clients d'une banque portugaise. En comparant des taux plutôt que des volumes, j'ai montré que les étudiants et les retraités souscrivent le plus (31&nbsp;% et 25&nbsp;%, contre 11&nbsp;% en moyenne), et que les appels les plus longs aboutissent bien plus souvent.</p>
-        <p class="note">Données publiques UCI Bank Marketing, Master 2 IMSD.</p>
+        <p class="note">Données publiques UCI Bank Marketing, Master 2 IMSD. Suite du projet : le modèle de prédiction avec Dataiku, présenté plus haut.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Plotly</span><span class="chip">Seaborn</span></div>
         <a class="btn btn-ghost" style="margin-top:22px;align-self:flex-start" href="https://github.com/narimanebenacer6-ops/bank-marketing-visualisation" target="_blank" rel="noopener">Voir le notebook <span class="arrow">→</span></a>
       </div>
@@ -304,10 +408,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 03 METHODE -->
-<section id="methode" style="padding-top:40px">
+<!-- 03 CERTIFICATIONS -->
+<section class="light" id="certifications">
   <div class="wrap">
-    <div class="label mono"><span class="n">03</span><span class="ln"></span>Méthode</div>
+    <div class="label mono"><span class="n">03</span><span class="ln"></span>Certifications</div>
+    <div class="head">
+      <h2>Des compétences vérifiées, pas seulement déclarées.</h2>
+      <p>4 certifications obtenues en décembre 2026, chacune mise en pratique dans un projet ou en entreprise.</p>
+    </div>
+    <div class="certs">
+      <div class="cert"><div class="badge" style="background:#2AB1AC">DK</div><h3>Dataiku Core Designer</h3><div class="org">Dataiku Academy</div><div class="when mono">Décembre 2026</div><p><b>Ce que ça prouve :</b> je sais construire un projet complet dans Dataiku, de l'import des données au dashboard, avec les recettes visuelles et le Flow.</p></div>
+      <div class="cert"><div class="badge" style="background:#1F8C88">ML</div><h3>Dataiku ML Practitioner</h3><div class="org">Dataiku Academy</div><div class="when mono">Décembre 2026</div><p><b>Ce que ça prouve :</b> je sais entraîner, comparer et évaluer des modèles de machine learning, et choisir la bonne métrique.</p></div>
+      <div class="cert"><div class="badge" style="background:#FF3621">DB</div><h3>Databricks Fundamentals</h3><div class="org">Databricks Academy</div><div class="when mono">Décembre 2026</div><p><b>Ce que ça prouve :</b> je connais la plateforme Databricks et le traitement de gros volumes de données, que j'ai utilisés avec Spark en entreprise.</p></div>
+      <div class="cert"><div class="badge" style="background:#2E7D32">SFC</div><h3>Scrum Fundamentals Certified</h3><div class="org">SCRUMstudy</div><div class="when mono">Décembre 2026</div><p><b>Ce que ça prouve :</b> je connais le cadre Scrum (rôles, sprints, backlog), que j'ai pratiqué pendant 3 ans avec les équipes métiers.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 METHODE -->
+<section id="methode">
+  <div class="wrap">
+    <div class="label mono"><span class="n">04</span><span class="ln"></span>Méthode</div>
     <div class="head">
       <h2>Comprendre, fiabiliser, modéliser, partager.</h2>
       <p>La même démarche, du stage au projet personnel.</p>
@@ -321,10 +442,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 04 PARCOURS -->
+<!-- 05 PARCOURS -->
 <section class="light" id="parcours">
   <div class="wrap">
-    <div class="label mono"><span class="n">04</span><span class="ln"></span>Parcours</div>
+    <div class="label mono"><span class="n">05</span><span class="ln"></span>Parcours</div>
     <div class="head">
       <h2>Près de 4 ans entre les données et les métiers.</h2>
       <p>Une expérience en entreprise, puis un Master en science des données en France.</p>
@@ -357,9 +478,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="label mono"><span class="n">05</span><span class="ln"></span>Contact</div>
+    <div class="label mono"><span class="n">06</span><span class="ln"></span>Contact</div>
     <h2>Vous cherchez quelqu'un de rigoureux pour vos données&nbsp;?</h2>
-    <p class="lead">Je suis disponible immédiatement pour un CDI de Data Analyst, Business Analyst ou Consultante Data, en Île-de-France ou ailleurs en France. Parlons de votre besoin.</p>
+    <p class="lead">Je suis disponible immédiatement pour un CDI de Data Analyst, Data Scientist, Business Analyst ou Consultante Data, en Île-de-France ou ailleurs en France. Parlons de votre besoin.</p>
     <div class="cta">
       <a class="btn btn-accent" href="mailto:narimanebenacer6@gmail.com">M'écrire un e-mail <span class="arrow">→</span></a>
       <a class="btn btn-ghost" href="CV_Narimane_Benacer.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
@@ -374,6 +495,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 </main>
 
-<footer><div class="wrap"><span>© 2026 Narimane Benacer</span><span>Data Analyst · Business Analyst · Île-de-France</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Narimane Benacer</span><span>Data Analyst · Data Scientist · Business Analyst · Île-de-France</span></div></footer>
+<script>
+(function(){var lb=document.getElementById('lb');if(!lb)return;var im=lb.querySelector('img');
+document.querySelectorAll('.gallery figure').forEach(function(f){f.addEventListener('click',function(){im.src=f.getAttribute('data-src');im.alt=f.querySelector('img').alt;lb.classList.add('on');});});
+lb.addEventListener('click',function(){lb.classList.remove('on');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');});})();
+</script>
 </body>
 </html>
